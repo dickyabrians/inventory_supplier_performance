@@ -4,7 +4,7 @@ End-to-end data cleaning and monitoring workflow for incoming inventory and supp
 
 ![Inventory & Supplier Performance Monitoring Dashboard](dashboard/inventory_supplier_performance_monitoring.png)
 
-**Read the full case study explanation on Medium: (https://medium.com/@dickyabrians/leveraging-product-age-data-to-mitigate-deadstock-risk-for-improving-sales-performance-using-sql-10ec5514aa92?sharedUserId=dickyabrians)**
+**Read the full case study explanation on Medium: (...)**
 
 ## 📌 Project Background & Objectives
 The high volume of incoming goods can impact the performance of the Raw Material Warehouse, sometimes making it difficult for the warehouse team to manage or analyze the inventory on hand. The objectives of this data analysis include:
