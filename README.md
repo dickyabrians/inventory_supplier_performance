@@ -2,7 +2,7 @@
 
 End-to-end data cleaning and monitoring workflow for incoming inventory and supplier Quality Control (QC) performance in the manufacturing sector (Jan–Nov 2026). Built with **Python (`pandas`)** and visualized as an executive **BI Dashboard** using Tableau.
 
-![Inventory & Supplier Performance Monitoring Dashboard](dashboard/Dashboard%201.png)
+![Inventory & Supplier Performance Monitoring Dashboard](dashboard/inventory_supplier_performance_monitoring.png)
 
 **Read the full case study explanation on Medium: (https://medium.com/@dickyabrians/leveraging-product-age-data-to-mitigate-deadstock-risk-for-improving-sales-performance-using-sql-10ec5514aa92?sharedUserId=dickyabrians)**
 
