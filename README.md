@@ -4,7 +4,7 @@ End-to-end data cleaning and monitoring workflow for incoming inventory and supp
 
 ![Inventory & Supplier Performance Monitoring Dashboard](dashboard/inventory_supplier_performance_monitoring.png)
 
-**Read the full case study explanation on Medium: (...)**
+**Read the full case study explanation on Medium: ([...](https://medium.com/@dickyabrians/from-57-866-data-rows-to-a-single-dashboard-monitoring-incoming-goods-and-supplier-quality-a5f81a2ee4bd))**
 
 ## 📌 Project Background & Objectives
 The high volume of incoming goods can impact the performance of the Raw Material Warehouse, sometimes making it difficult for the warehouse team to manage or analyze the inventory on hand. The objectives of this data analysis include:
