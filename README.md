@@ -10,7 +10,7 @@ End-to-end data cleaning and monitoring workflow for incoming inventory and supp
 The high volume of incoming goods can impact the performance of the Raw Material Warehouse, sometimes making it difficult for the warehouse team to manage or analyze the inventory on hand. The objectives of this data analysis include:
 1. Evaluating the quantity of incoming goods.
 2. See the trend of fail goods that we receive.
-3. Assessing the performance of the goods received from the supplier.
+3. Assessing the performance of the goods received from all suppliers.
 
 ## 🗂️ Repository Structure
 ```text
@@ -63,7 +63,7 @@ Starting from **57,866 raw incoming records** (`inventory_in.csv`), the pipeline
 - **Material In Records (Clean):** `13,672` transactions (`2026-01-02` to `2026-11-21`)
 - **Active Suppliers:** `186`
 - **Average Fail Rate (Dashboard KPI):** `2.55%` (The average fail rate is calculated based on the mean fail rate per item, rather than by dividing the total quantity of failed items by the total quantity received. This is because each item has a different unit of measurement, making it inappropriate to sum all failed quantities and divide that figure by the total quantity received.) 
-- **Progress QC Total (Dashboard KPI):** `72.11%`
+- **Progress QC Total (Dashboard KPI):** `72.11%` (We have to make sure that all Incoming Goods have to be Quality Checked)
 
 ## Key Insights from the Dashboard
 
