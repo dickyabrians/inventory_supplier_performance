@@ -1,6 +1,11 @@
+from pathlib import Path
+
 import pandas as pd
 
-PATH = r"C:\Users\DICKY\Data Analytics\Python Project\Inventory Performance\inventory_in.csv"
+# Path relatif terhadap root repository (script ada di src/)
+BASE_DIR = Path(__file__).resolve().parent.parent
+PATH = BASE_DIR / "data" / "raw" / "inventory_in.csv"
+OUTPUT = BASE_DIR / "data" / "processed" / "inventory_in_clean.csv"
 QTY = ["Qty", "Qty Pass", "Qty Fail"]
 KOLOM = ["In Type", "In#", "Date", "Supplier", "Warehouse", "Type", "Group", "ID", "Unit"] + QTY
 
@@ -47,4 +52,6 @@ hasil = df_1.copy()
 for kolom in ["Fail Rate %", "Progress QC %"]:
     hasil[kolom] = hasil[kolom].map("{:.2%}".format, na_action="ignore")
 
-hasil.to_csv("inventory_in_clean.csv", index=False, encoding="utf-8")
+OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+hasil.to_csv(OUTPUT, index=False, encoding="utf-8")
+print("Tersimpan di :", OUTPUT)
